@@ -1,0 +1,61 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environments
+venv/
+ENV/
+.runner_venv/
+new_venv/
+Scripts/
+Lib/
+bin/
+include/
+pyvenv.cfg
+.runner_venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Large Model Files
+*.pkl
+models/
+!models/.gitkeep
+
+# Environment variables
+.env
+.env.local
+
+# Vercel
+.vercel
+
+# Data
+Training.csv
+Drug.csv
+partial/
+diseaseprediction_clean/
+
+# OS
+.DS_Store
