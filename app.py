@@ -1,5 +1,5 @@
 from flask import Flask, render_template, request, redirect
-import joblib
+# import joblib
 import google.generativeai as genai
 import openai
 import os
@@ -16,13 +16,9 @@ OPENAI_API_KEY = os.getenv("OPENAI_API_KEY", "")
 OPENROUTER_API_KEY = os.getenv("OPENROUTER_API_KEY", "")
 
 
-class EnsembleModel:
-    def __init__(self):
-        pass  # Define your model architecture here
-
 # Now try loading again
-disease_model = joblib.load('ensemble_model.pkl')
-drug_model = joblib.load('medical_rf.pkl')
+# disease_model = joblib.load('ensemble_model.pkl')
+# drug_model = joblib.load('medical_rf.pkl')
 
 
 symptom_to_disease = {
